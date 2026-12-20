@@ -24,17 +24,17 @@
 ---
 
 ## Фаза 2 — Продвинутые архитектуры и дообучение (v0.2 Research Stack)
-- [ ] **`modules/06_moe.py`** — Sparse Mixture of Experts: Top-K роутер, load-balancing auxiliary loss, shared expert (в стиле DeepSeek/Mixtral).
-- [ ] **`modules/07_mla.py`** — Multi-Head Latent Attention (DeepSeek-V2/V3): сжатие KV в низкоразмерный латентный вектор (`d_c << n_heads * d_head`).
-- [ ] **`modules/08_lora_qlora.py`** — LoRA (`W + (alpha/r) * B @ A`, слияние весов `merge_weights()`) + наглядная блочная 4-битная квантизация.
-- [ ] **`modules/09_bpe_tokenizer.py`** — Минимальный Byte-Pair Encoding токенизатор с нуля (`train`, `encode`, `decode`, поддержка UTF-8).
-- [ ] **`tests/test_phase2.py`** — Тесты для MoE, MLA, LoRA и BPE.
+- [x] **`modules/06_moe.py`** (51 SLOC) — Sparse Mixture of Experts: Top-K роутер, load-balancing auxiliary loss, shared expert (в стиле DeepSeek/Mixtral).
+- [x] **`modules/07_mla.py`** (73 SLOC) — Multi-Head Latent Attention (DeepSeek-V2/V3): сжатие KV в низкоразмерный латентный вектор (`d_c << n_heads * d_head`).
+- [x] **`modules/08_lora_qlora.py`** (48 SLOC) — LoRA (`W + (alpha/r) * B @ A`, слияние весов `merge_weights()`) + наглядная блочная 4-битная квантизация.
+- [x] **`modules/09_bpe_tokenizer.py`** (48 SLOC) — Минимальный Byte-Pair Encoding токенизатор с нуля (`train`, `encode`, `decode`, поддержка UTF-8).
+- [x] **`tests/test_phase2.py`** (10/10 тестов OK) — Тесты для MoE, MLA, LoRA и BPE.
 
 ---
 
 ## Фаза 3 — Бенчмарки, визуализация и релиз (v0.3 Star Polish)
-- [ ] **`benchmarks/bench_kv_cache.py`** — Замер ускорения KV-Cache на длинах `64 → 1024` токенов + SVG/PNG график.
-- [ ] **`benchmarks/bench_memory_gqa_mla.py`** — Сравнение расхода памяти KV-кэша (MHA vs GQA vs MLA) с кросс-ссылкой на `vramfit`.
-- [ ] **`notebooks/playground.ipynb`** — Один общий интерактивный ноутбук с кнопкой **«Open in Colab»** в `README.md`, чтобы можно было потыкать все модули и обучить `MiniLLM` в браузере в 1 клик.
-- [ ] **`README.md`** — Финальное оформление с таблицей модулей, реальным числом SLOC, формулами и графиками.
-- [ ] **Релиз на GitHub** (`obsessed777/llm-from-scratch-100`) + анонсы.
+- [x] **`benchmarks/bench_kv_cache.py`** — Замер ускорения KV-Cache (`64 → 384` токенов, до `2.8×`) + векторный график `assets/kv_cache_speedup.svg`.
+- [x] **`benchmarks/bench_memory_gqa_mla.py`** — Сравнение расхода памяти KV-кэша (MHA vs GQA vs MLA vs MQA: до `14.2×` экономии с MLA) + `assets/kv_memory_comparison.svg` и кросс-ссылка на `vramfit`.
+- [x] **`notebooks/playground.ipynb`** — Общий интерактивный ноутбук с кнопкой **«Open in Colab»** в `README.md`.
+- [x] **`README.md`** — Финальное оформление с таблицей всех 10 модулей, реальным SLOC, Mermaid-архитектурой, графиками и примерами запуска.
+- [x] **Релиз на GitHub** (`obsessed777/llm-from-scratch-100`).

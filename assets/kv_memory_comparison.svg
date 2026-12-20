@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
+  <rect width="760" height="270" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="34" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">KV-Cache VRAM at 32,768 Context (32 layers, d_head=128, BF16, batch=1)</text>
+  <g font-family="Consolas, Menlo, monospace">
+    <text x="226" y="82" fill="#e6edf3" font-size="13" text-anchor="end">MHA (32/32 heads)</text><rect x="240" y="66" width="410.0" height="24" rx="5" fill="#f85149"/><text x="660.0" y="83" fill="#c9d1d9" font-size="12">16.00 GB (baseline)</text><text x="226" y="128" fill="#e6edf3" font-size="13" text-anchor="end">GQA (8/32, Llama/Qwen)</text><rect x="240" y="112" width="102.5" height="24" rx="5" fill="#d29922"/><text x="352.5" y="129" fill="#c9d1d9" font-size="12">4.00 GB (4.0x smaller)</text><text x="226" y="174" fill="#e6edf3" font-size="13" text-anchor="end">MLA (DeepSeek latent)</text><rect x="240" y="158" width="28.8" height="24" rx="5" fill="#58a6ff"/><text x="278.8" y="175" fill="#c9d1d9" font-size="12">1.12 GB (14.2x smaller)</text><text x="226" y="220" fill="#e6edf3" font-size="13" text-anchor="end">MQA (1/32 head)</text><rect x="240" y="204" width="12.8" height="24" rx="5" fill="#3fb950"/><text x="262.8" y="221" fill="#c9d1d9" font-size="12">0.50 GB (32.0x smaller)</text>
+  </g>
+</svg>
