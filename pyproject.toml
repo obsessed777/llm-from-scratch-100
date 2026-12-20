@@ -1,0 +1,10 @@
+[project]
+name = "llm-from-scratch-100"
+version = "0.1.0"
+description = "Clean, standalone ~100-line PyTorch implementations of modern LLM building blocks (RMSNorm, SwiGLU, RoPE, GQA, KV-Cache, MoE, MLA, LoRA, BPE, Mini-LLM)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.4",
+]
